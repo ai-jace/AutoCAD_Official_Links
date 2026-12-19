@@ -187,6 +187,16 @@ AutoCAD Simplified Chinese Official Links Collection
 
 [https://up.autodesk.com/prd/2025/ACD/BFCE06C1-93A8-3AE1-B38F-74C1FD46FB04/AutoCAD_2025.1.4_Update.exe](https://up.autodesk.com/prd/2025/ACD/BFCE06C1-93A8-3AE1-B38F-74C1FD46FB04/AutoCAD_2025.1.4_Update.exe)
 
+## AutoCAD_Mechanical 2025 x64
+
+[https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2025/AMECH_PP/3CB969A9-51E8-3BE6-917F-935D3ACCC692/SFX/AutoCAD_Mechanical_2025_Simplified_Chinese_Win_64bit_db_001_002.exe](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2025/AMECH_PP/3CB969A9-51E8-3BE6-917F-935D3ACCC692/SFX/AutoCAD_Mechanical_2025_Simplified_Chinese_Win_64bit_db_001_002.exe)
+[https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2025/AMECH_PP/3CB969A9-51E8-3BE6-917F-935D3ACCC692/SFX/AutoCAD_Mechanical_2025_Simplified_Chinese_Win_64bit_db_002_002.7z](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2025/AMECH_PP/3CB969A9-51E8-3BE6-917F-935D3ACCC692/SFX/AutoCAD_Mechanical_2025_Simplified_Chinese_Win_64bit_db_002_002.7z)
+
+### AutoCAD_Mechanical 2025.0.2 Update x64
+
+[https://up1.autodesk.com/prd/2025/AMECH_PP/3F7A4189-410A-3EA1-8BDA-DA8EA2954903//AutoCAD_Mechanical_2025.0.2_Update.exe](https://up1.autodesk.com/prd/2025/AMECH_PP/3F7A4189-410A-3EA1-8BDA-DA8EA2954903//AutoCAD_Mechanical_2025.0.2_Update.exe)
+
+
 ## AutoCAD 2026 x64
 
 [https://dds.autodesk.com/NetSWDLD/ODIS/prd/2026/ACD/9165B4AF-8BF4-37D6-882D-694B73603AED/SFX/ACD_2026_simplified_chinese_win_db_002_002.7z](https://dds.autodesk.com/NetSWDLD/ODIS/prd/2026/ACD/9165B4AF-8BF4-37D6-882D-694B73603AED/SFX/ACD_2026_simplified_chinese_win_db_002_002.7z)
@@ -195,6 +205,16 @@ AutoCAD Simplified Chinese Official Links Collection
 
 [https://up.autodesk.com/prd/2026/ACD/4CB8D069-7921-37AB-BA9E-702CFB3F825B/AutoCAD_2026.1.2_Update.exe](https://up.autodesk.com/prd/2026/ACD/4CB8D069-7921-37AB-BA9E-702CFB3F825B/AutoCAD_2026.1.2_Update.exe)
 
+## AutoCAD_Mechanical 2026 x64
+
+[https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2026/AMECH_PP/6C0805A5-1DE9-3978-8DE5-94CFDEDF9126/SFX/AutoCAD_Mechanical_2026_Simplified_Chinese_Win_64bit_db_001_002.exe](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2026/AMECH_PP/6C0805A5-1DE9-3978-8DE5-94CFDEDF9126/SFX/AutoCAD_Mechanical_2026_Simplified_Chinese_Win_64bit_db_001_002.exe)
+[https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2026/AMECH_PP/6C0805A5-1DE9-3978-8DE5-94CFDEDF9126/SFX/AutoCAD_Mechanical_2026_Simplified_Chinese_Win_64bit_db_002_002.7z](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2026/AMECH_PP/6C0805A5-1DE9-3978-8DE5-94CFDEDF9126/SFX/AutoCAD_Mechanical_2026_Simplified_Chinese_Win_64bit_db_002_002.7z)
+
+### AutoCAD_Mechanical 2026.0.2 Update x64
+
+[https://up1.autodesk.com/prd/2026/AMECH_PP/1C6ECCAD-4E17-3FD0-8C37-0E973CF8F47B//AutoCAD_Mechanical_2026.0.2_Update.exe](https://up1.autodesk.com/prd/2026/AMECH_PP/1C6ECCAD-4E17-3FD0-8C37-0E973CF8F47B//AutoCAD_Mechanical_2026.0.2_Update.exe)
+
+
 ## AutoCAD 2027 x64
 
 [https://trial2.autodesk.com/NetSWDLD/ODIS/prd/2027/ACD/7D80AF85-9A41-3CD8-83CF-1A5A3C67AB47/SFX/ACD_2027_simplified_chinese_win_db_002_002.7z](https://trial2.autodesk.com/NetSWDLD/ODIS/prd/2027/ACD/7D80AF85-9A41-3CD8-83CF-1A5A3C67AB47/SFX/ACD_2027_simplified_chinese_win_db_002_002.7z)
@@ -202,3 +222,15 @@ AutoCAD Simplified Chinese Official Links Collection
 ### AutoCAD 2027.1.1 Update x64
 
 [https://up.autodesk.com/prd/2027/ACD/12B8EF20-974D-3037-AFD9-FF2C90CBD6E8/AutoCAD_2027.1.1_Update.exe](https://up.autodesk.com/prd/2027/ACD/12B8EF20-974D-3037-AFD9-FF2C90CBD6E8/AutoCAD_2027.1.1_Update.exe)
+
+## AutoCAD_Mechanical 2027 x64
+
+[https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2027/AMECH_PP/70594420-E4A0-37BA-B387-6C44E389754C/SFX/AMECH_PP_2027_simplified_chinese_win_db_001_002.exe](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2027/AMECH_PP/70594420-E4A0-37BA-B387-6C44E389754C/SFX/AMECH_PP_2027_simplified_chinese_win_db_001_002.exe)
+[https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2027/AMECH_PP/70594420-E4A0-37BA-B387-6C44E389754C/SFX/AMECH_PP_2027_simplified_chinese_win_db_002_002.7z](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2027/AMECH_PP/70594420-E4A0-37BA-B387-6C44E389754C/SFX/AMECH_PP_2027_simplified_chinese_win_db_002_002.7z)
+
+### AutoCAD_Mechanical 2027.0.1 Update x64
+
+[https://up1.autodesk.com/prd/2027/AMECH_PP/62B9F22F-2C00-3044-8771-4D57FA10DDFD//AutoCAD_Mechanical_2027.0.1_Update.exe](https://up1.autodesk.com/prd/2027/AMECH_PP/62B9F22F-2C00-3044-8771-4D57FA10DDFD//AutoCAD_Mechanical_2027.0.1_Update.exe)
+
+
+

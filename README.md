@@ -174,7 +174,7 @@ AutoCAD Simplified Chinese Official Links Collection
 [https://efulfillment.autodesk.com/NetSWDLD/2024/AMECH_PP/569F1BA0-283D-3CA4-9FBE-9D09CA7724D9/SFX/AutoCAD_Mechanical_2024_Simplified_Chinese_Win_64bit_dlm_001_002.sfx.exe](https://efulfillment.autodesk.com/NetSWDLD/2024/AMECH_PP/569F1BA0-283D-3CA4-9FBE-9D09CA7724D9/SFX/AutoCAD_Mechanical_2024_Simplified_Chinese_Win_64bit_dlm_001_002.sfx.exe)
 [https://efulfillment.autodesk.com/NetSWDLD/2024/AMECH_PP/569F1BA0-283D-3CA4-9FBE-9D09CA7724D9/SFX/AutoCAD_Mechanical_2024_Simplified_Chinese_Win_64bit_dlm_002_002.sfx.exe](https://efulfillment.autodesk.com/NetSWDLD/2024/AMECH_PP/569F1BA0-283D-3CA4-9FBE-9D09CA7724D9/SFX/AutoCAD_Mechanical_2024_Simplified_Chinese_Win_64bit_dlm_002_002.sfx.exe)
 
-## AutoCAD_Mechanical 2024.0.2 Update x64
+### AutoCAD_Mechanical 2024.0.2 Update x64
 
 [https://up1.autodesk.com/NetSWCOM/prd/2024/AMECH_PP/7D28BBD1-01F6-377E-A3BA-534C005D419E//AutoCAD_Mechanical_2024.0.2_Update.exe](https://up1.autodesk.com/NetSWCOM/prd/2024/AMECH_PP/7D28BBD1-01F6-377E-A3BA-534C005D419E//AutoCAD_Mechanical_2024.0.2_Update.exe)
 

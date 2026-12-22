@@ -178,6 +178,14 @@ AutoCAD Simplified Chinese Official Links Collection
 
 [https://up1.autodesk.com/NetSWCOM/prd/2024/AMECH_PP/7D28BBD1-01F6-377E-A3BA-534C005D419E//AutoCAD_Mechanical_2024.0.2_Update.exe](https://up1.autodesk.com/NetSWCOM/prd/2024/AMECH_PP/7D28BBD1-01F6-377E-A3BA-534C005D419E//AutoCAD_Mechanical_2024.0.2_Update.exe)
 
+### AutoCAD_Plant_3D 2024 x64
+
+[https://efulfillment.autodesk.com/NetSWDLD/2024/PLNT3D/475BCAC2-5558-3EB2-9CAE-38FF907BECFD/SFX/AutoCAD_Plant_3D_2024_Simplified_Chinese_Win_64bit_dlm_001_002.sfx.exe](https://efulfillment.autodesk.com/NetSWDLD/2024/PLNT3D/475BCAC2-5558-3EB2-9CAE-38FF907BECFD/SFX/AutoCAD_Plant_3D_2024_Simplified_Chinese_Win_64bit_dlm_001_002.sfx.exe)
+[https://efulfillment.autodesk.com/NetSWDLD/2024/PLNT3D/475BCAC2-5558-3EB2-9CAE-38FF907BECFD/SFX/AutoCAD_Plant_3D_2024_Simplified_Chinese_Win_64bit_dlm_002_002.sfx.exe](https://efulfillment.autodesk.com/NetSWDLD/2024/PLNT3D/475BCAC2-5558-3EB2-9CAE-38FF907BECFD/SFX/AutoCAD_Plant_3D_2024_Simplified_Chinese_Win_64bit_dlm_002_002.sfx.exe)
+
+### AutoCAD_Plant_3D_2024.1.2_Update x64
+
+[https://up1.autodesk.com/NetSWCOM/prd/PLNT3D/45C52E2E-6738-30D2-9BB9-1D5A5FFCA9F5//AutoCAD_Plant_3D_2024.1.2_Update.exe](https://up1.autodesk.com/NetSWCOM/prd/PLNT3D/45C52E2E-6738-30D2-9BB9-1D5A5FFCA9F5//AutoCAD_Plant_3D_2024.1.2_Update.exe)
 
 ## AutoCAD 2025 x64
 
@@ -197,6 +205,15 @@ AutoCAD Simplified Chinese Official Links Collection
 [https://up1.autodesk.com/prd/2025/AMECH_PP/3F7A4189-410A-3EA1-8BDA-DA8EA2954903//AutoCAD_Mechanical_2025.0.2_Update.exe](https://up1.autodesk.com/prd/2025/AMECH_PP/3F7A4189-410A-3EA1-8BDA-DA8EA2954903//AutoCAD_Mechanical_2025.0.2_Update.exe)
 
 
+### AutoCAD_Plant_3D 2025 x64
+
+[https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2025/PLNT3D/A22F9D0C-D365-3098-8171-AA2BBA85E10E/SFX/AutoCAD_Plant_3D_2025_Simplified_Chinese_Win_64bit_db_001_002.exe](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2025/PLNT3D/A22F9D0C-D365-3098-8171-AA2BBA85E10E/SFX/AutoCAD_Plant_3D_2025_Simplified_Chinese_Win_64bit_db_001_002.exe)
+[https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2025/PLNT3D/A22F9D0C-D365-3098-8171-AA2BBA85E10E/SFX/AutoCAD_Plant_3D_2025_Simplified_Chinese_Win_64bit_db_002_002.7z](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2025/PLNT3D/A22F9D0C-D365-3098-8171-AA2BBA85E10E/SFX/AutoCAD_Plant_3D_2025_Simplified_Chinese_Win_64bit_db_002_002.7z)
+
+### AutoCAD_Plant_3D_2025.2_Update x64
+
+[https://up1.autodesk.com/prd/2025/PLNT3D/75E288DD-DBF6-3C8B-BEB1-3979528F599F//AutoCAD_Plant_3D_2025.2_Update.exe](https://up1.autodesk.com/prd/2025/PLNT3D/75E288DD-DBF6-3C8B-BEB1-3979528F599F//AutoCAD_Plant_3D_2025.2_Update.exe)
+
 ## AutoCAD 2026 x64
 
 [https://dds.autodesk.com/NetSWDLD/ODIS/prd/2026/ACD/9165B4AF-8BF4-37D6-882D-694B73603AED/SFX/ACD_2026_simplified_chinese_win_db_002_002.7z](https://dds.autodesk.com/NetSWDLD/ODIS/prd/2026/ACD/9165B4AF-8BF4-37D6-882D-694B73603AED/SFX/ACD_2026_simplified_chinese_win_db_002_002.7z)
@@ -214,6 +231,14 @@ AutoCAD Simplified Chinese Official Links Collection
 
 [https://up1.autodesk.com/prd/2026/AMECH_PP/1C6ECCAD-4E17-3FD0-8C37-0E973CF8F47B//AutoCAD_Mechanical_2026.0.2_Update.exe](https://up1.autodesk.com/prd/2026/AMECH_PP/1C6ECCAD-4E17-3FD0-8C37-0E973CF8F47B//AutoCAD_Mechanical_2026.0.2_Update.exe)
 
+### AutoCAD_Plant_3D 2026 x64
+
+[https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2026/PLNT3D/820DC129-7C8B-36EB-851B-EDCF751CB379/SFX/AutoCAD_Plant_3D_2026_Simplified_Chinese_Win_64bit_db_001_002.exe](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2026/PLNT3D/820DC129-7C8B-36EB-851B-EDCF751CB379/SFX/AutoCAD_Plant_3D_2026_Simplified_Chinese_Win_64bit_db_001_002.exe)
+[https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2026/PLNT3D/820DC129-7C8B-36EB-851B-EDCF751CB379/SFX/AutoCAD_Plant_3D_2026_Simplified_Chinese_Win_64bit_db_002_002.7z](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2026/PLNT3D/820DC129-7C8B-36EB-851B-EDCF751CB379/SFX/AutoCAD_Plant_3D_2026_Simplified_Chinese_Win_64bit_db_002_002.7z)
+
+### AutoCAD_Plant_3D_2026.2_Update x64
+
+[https://up1.autodesk.com/prd/2026/PLNT3D/34C0A2AE-7D42-3E09-9641-57706DA1046E//AutoCAD_Plant_3D_2026.2_Update.exe](https://up1.autodesk.com/prd/2026/PLNT3D/34C0A2AE-7D42-3E09-9641-57706DA1046E//AutoCAD_Plant_3D_2026.2_Update.exe)
 
 ## AutoCAD 2027 x64
 
@@ -231,6 +256,5 @@ AutoCAD Simplified Chinese Official Links Collection
 ### AutoCAD_Mechanical 2027.0.1 Update x64
 
 [https://up1.autodesk.com/prd/2027/AMECH_PP/62B9F22F-2C00-3044-8771-4D57FA10DDFD//AutoCAD_Mechanical_2027.0.1_Update.exe](https://up1.autodesk.com/prd/2027/AMECH_PP/62B9F22F-2C00-3044-8771-4D57FA10DDFD//AutoCAD_Mechanical_2027.0.1_Update.exe)
-
 
 
